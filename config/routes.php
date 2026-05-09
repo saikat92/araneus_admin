@@ -143,3 +143,12 @@ $router->post('/admin/settings/company',               'SettingsController@saveC
 $router->post('/admin/settings/employees/create',      'SettingsController@storeEmployee');
 $router->post('/admin/settings/employees/{id}/edit',   'SettingsController@updateEmployee');
 $router->post('/admin/settings/employees/{id}/delete', 'SettingsController@deleteEmployee');
+
+// ── Certificates ──────────────────────────────────────────────────────────────
+$router->get('/admin/certificates',              'CertificateController@index');
+$router->get('/admin/certificates/create',       'CertificateController@create');
+$router->post('/admin/certificates/create',      'CertificateController@store');
+$router->get('/admin/certificates/{id}',         'CertificateController@show');
+$router->get('/admin/certificates/{id}/print',   'CertificateController@print');
+$router->post('/admin/certificates/{id}/revoke', 'CertificateController@revoke');
+$router->post('/admin/certificates/{id}/delete', 'CertificateController@delete');

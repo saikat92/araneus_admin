@@ -46,6 +46,8 @@ body{background:#f0f2f7;font-size:.9rem;}
     <a href="<?= APP_URL ?>/admin/enrollments" class="nav-link <?= strpos($_SERVER['REQUEST_URI'],'/enrollments')!==false?'active':'' ?>"><i class="fa fa-list-check"></i> Enrollments</a>
     <a href="<?= APP_URL ?>/admin/assignments"  class="nav-link <?= strpos($_SERVER['REQUEST_URI'],'/assignments')!==false?'active':'' ?>"><i class="fa fa-pen-to-square"></i> Assignments</a>
     <a href="<?= APP_URL ?>/admin/submissions"  class="nav-link <?= strpos($_SERVER['REQUEST_URI'],'/submissions')!==false?'active':'' ?>"><i class="fa fa-file-arrow-up"></i> Submissions</a>
+    <a href="<?= APP_URL ?>/admin/certificates" class="nav-link <?= strpos($_SERVER['REQUEST_URI'],'/certificates')!==false?'active':'' ?>"><i class="fa fa-certificate"></i> Certificates
+</a>
 
     <div class="nav-section">Business</div>
     <a href="<?= APP_URL ?>/admin/clients"   class="nav-link <?= strpos($_SERVER['REQUEST_URI'],'/clients')!==false?'active':'' ?>"><i class="fa fa-building"></i> Clients</a>

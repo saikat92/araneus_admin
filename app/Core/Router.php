@@ -3,7 +3,6 @@ namespace App\Core;
 
 class Router {
     private array $routes = [];
-
     public function get(string $pattern, string $handler): void {
         $this->routes['GET'][$pattern] = $handler;
     }
